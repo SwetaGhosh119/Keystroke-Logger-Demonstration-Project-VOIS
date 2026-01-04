@@ -1,0 +1,187 @@
+[
+    {
+        "event": "Pressed",
+        "key": "Key.shift",
+        "time": "2026-01-04 20:51:35"
+    },
+    {
+        "event": "Pressed",
+        "key": "Key.shift",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Pressed",
+        "key": "'G'",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Released",
+        "key": "Key.shift",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Released",
+        "key": "'g'",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Pressed",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Released",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Pressed",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:36"
+    },
+    {
+        "event": "Released",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:37"
+    },
+    {
+        "event": "Pressed",
+        "key": "'k'",
+        "time": "2026-01-04 20:51:37"
+    },
+    {
+        "event": "Released",
+        "key": "'k'",
+        "time": "2026-01-04 20:51:37"
+    },
+    {
+        "event": "Pressed",
+        "key": "'s'",
+        "time": "2026-01-04 20:51:37"
+    },
+    {
+        "event": "Released",
+        "key": "'s'",
+        "time": "2026-01-04 20:51:37"
+    },
+    {
+        "event": "Pressed",
+        "key": "Key.space",
+        "time": "2026-01-04 20:51:38"
+    },
+    {
+        "event": "Released",
+        "key": "Key.space",
+        "time": "2026-01-04 20:51:38"
+    },
+    {
+        "event": "Pressed",
+        "key": "'f'",
+        "time": "2026-01-04 20:51:38"
+    },
+    {
+        "event": "Released",
+        "key": "'f'",
+        "time": "2026-01-04 20:51:39"
+    },
+    {
+        "event": "Pressed",
+        "key": "'o'",
+        "time": "2026-01-04 20:51:39"
+    },
+    {
+        "event": "Released",
+        "key": "'o'",
+        "time": "2026-01-04 20:51:39"
+    },
+    {
+        "event": "Pressed",
+        "key": "'r'",
+        "time": "2026-01-04 20:51:39"
+    },
+    {
+        "event": "Released",
+        "key": "'r'",
+        "time": "2026-01-04 20:51:39"
+    },
+    {
+        "event": "Pressed",
+        "key": "Key.space",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Released",
+        "key": "Key.space",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Pressed",
+        "key": "Key.shift",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Pressed",
+        "key": "'G'",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Released",
+        "key": "Key.shift",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Released",
+        "key": "'g'",
+        "time": "2026-01-04 20:51:40"
+    },
+    {
+        "event": "Pressed",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:41"
+    },
+    {
+        "event": "Released",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:41"
+    },
+    {
+        "event": "Pressed",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:41"
+    },
+    {
+        "event": "Released",
+        "key": "'e'",
+        "time": "2026-01-04 20:51:41"
+    },
+    {
+        "event": "Pressed",
+        "key": "'k'",
+        "time": "2026-01-04 20:51:42"
+    },
+    {
+        "event": "Released",
+        "key": "'k'",
+        "time": "2026-01-04 20:51:42"
+    },
+    {
+        "event": "Pressed",
+        "key": "'s'",
+        "time": "2026-01-04 20:51:42"
+    },
+    {
+        "event": "Released",
+        "key": "'s'",
+        "time": "2026-01-04 20:51:42"
+    },
+    {
+        "event": "Pressed",
+        "key": "Key.enter",
+        "time": "2026-01-04 20:51:44"
+    },
+    {
+        "event": "Released",
+        "key": "Key.enter",
+        "time": "2026-01-04 20:51:44"
+    }
+]
